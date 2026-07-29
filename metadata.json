@@ -1,0 +1,6 @@
+{
+  "name": "Email Marketing Workshop Du Học",
+  "description": "Mẫu email marketing HTML/CSS dạng tối giản, tông màu xanh lá đậm dành cho Workshop Du Học với form đăng ký nhận vé và trình xuất mã HTML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

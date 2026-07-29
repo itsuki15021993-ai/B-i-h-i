@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  @font-face {
+    font-family: '#9Slide03 SFU Futura_05 ExtraBold';
+    src: local('#9Slide03 SFU Futura_05 ExtraBold'), local('SFU Futura ExtraBold'), local('Futura ExtraBold'), local('Futura-Bold'), local('Arial Black'), sans-serif;
+    font-weight: 800;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: '#9Slide03 SFU Napoli Light';
+    src: local('#9Slide03 SFU Napoli Light'), local('SFU Napoli Light'), local('Napoli Light'), local('Times New Roman'), local('Times'), serif;
+    font-weight: 300;
+    font-style: normal;
+  }
+}
+
+.font-title-custom {
+  font-family: '#9Slide03 SFU Futura_05 ExtraBold', 'Futura', 'Arial', sans-serif;
+}
+
+.font-content-custom {
+  font-family: '#9Slide03 SFU Napoli Light', 'Times New Roman', Times, serif;
+}
+
+.font-default-custom {
+  font-family: 'Times New Roman', Times, Georgia, serif;
+}
